@@ -11,7 +11,6 @@ from sklearn.metrics import accuracy_score
 
 warnings.filterwarnings('ignore')
 
-
 MODEL_FILE = "mesin_svm_unej.pkl"
 SCALER_FILE = "pengukur_skala.pkl"
 DATASET_FILE = "rekap_akademik_dummy.csv"
